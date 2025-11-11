@@ -1,0 +1,13 @@
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\obj\Debug\Handwriting recognition.csproj.AssemblyReference.cache
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\obj\Debug\Handwriting_Recognition_AI.Form1.resources
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\obj\Debug\Handwriting_recognition.Properties.Resources.resources
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\obj\Debug\Handwriting recognition.csproj.GenerateResource.cache
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\obj\Debug\Handwriting recognition.csproj.CoreCompileInputs.cache
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\bin\Debug\Handwriting recognition.exe.config
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\bin\Debug\Handwriting recognition.exe
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\bin\Debug\Handwriting recognition.pdb
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\bin\Debug\MathNet.Numerics.dll
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\bin\Debug\MathNet.Numerics.xml
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\obj\Debug\Handwrit.3C46A777.Up2Date
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\obj\Debug\Handwriting recognition.exe
+C:\Users\xuanm\Documents\00CS Projects\Handwriting recognition\Handwriting recognition\obj\Debug\Handwriting recognition.pdb

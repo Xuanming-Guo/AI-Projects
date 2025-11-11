@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\handwriting recognition\\neuralnetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|solutionrelative:handwriting recognition\\neuralnetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\handwriting recognition\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|solutionrelative:handwriting recognition\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|c:\\users\\xuanm\\iclouddrive\\backup documents\\00cs projects\\handwriting recognition\\handwriting recognition\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|solutionrelative:handwriting recognition\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\handwriting recognition\\datapoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|solutionrelative:handwriting recognition\\datapoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\handwriting recognition\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|solutionrelative:handwriting recognition\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\handwriting recognition\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|solutionrelative:handwriting recognition\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\handwriting recognition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4856039-4F82-4044-8E41-F834DFB8AC27}|Handwriting recognition\\Handwriting recognition.csproj|solutionrelative:handwriting recognition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Handwriting recognition\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Form1.Designer.cs",
+              "RelativeToolTip": "Handwriting recognition\\Form1.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T21:14:24.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Program.cs",
+              "RelativeDocumentMoniker": "Handwriting recognition\\Program.cs",
+              "ToolTip": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Program.cs",
+              "RelativeToolTip": "Handwriting recognition\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T21:12:05.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Form1.cs",
+              "RelativeDocumentMoniker": "Handwriting recognition\\Form1.cs",
+              "ToolTip": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Form1.cs",
+              "RelativeToolTip": "Handwriting recognition\\Form1.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAUwLsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T21:11:53.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NeuralNetwork.cs",
+              "DocumentMoniker": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\NeuralNetwork.cs",
+              "RelativeDocumentMoniker": "Handwriting recognition\\NeuralNetwork.cs",
+              "ToolTip": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\NeuralNetwork.cs",
+              "RelativeToolTip": "Handwriting recognition\\NeuralNetwork.cs",
+              "ViewState": "AQIAAIEAAAAAAAAAAAAAAIwAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T21:02:03.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Layer.cs",
+              "DocumentMoniker": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Layer.cs",
+              "RelativeDocumentMoniker": "Handwriting recognition\\Layer.cs",
+              "ToolTip": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Layer.cs",
+              "RelativeToolTip": "Handwriting recognition\\Layer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T21:01:47.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataPoint.cs",
+              "DocumentMoniker": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\DataPoint.cs",
+              "RelativeDocumentMoniker": "Handwriting recognition\\DataPoint.cs",
+              "ToolTip": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\DataPoint.cs",
+              "RelativeToolTip": "Handwriting recognition\\DataPoint.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T21:01:31.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Form1.cs",
+              "RelativeDocumentMoniker": "Handwriting recognition\\Form1.cs",
+              "ToolTip": "C:\\Users\\xuanm\\iCloudDrive\\Backup Documents\\00CS Projects\\Handwriting recognition\\Handwriting recognition\\Form1.cs [Design]",
+              "RelativeToolTip": "Handwriting recognition\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T21:01:05.88Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
